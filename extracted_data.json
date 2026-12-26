@@ -1,0 +1,872 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-26T22:20:40+02:00",
+  "sources": [
+    {
+      "tool": "kiro",
+      "root_path": "kiro-steering",
+      "files": [
+        {
+          "path": "C:/Users/elish/Elishevas original storage/Elisheva/Ai developer/second project/rag-md/kiro-steering/product.md",
+          "last_modified": "2026-12-21T21:08:58+02:00",
+          "hash": "sha256:f1db49456c7078707c6a083703e59985be5107c4814be3bf2a7a0c5320468306"
+        },
+        {
+          "path": "C:/Users/elish/Elishevas original storage/Elisheva/Ai developer/second project/rag-md/kiro-steering/structure.md",
+          "last_modified": "2026-12-21T21:09:20+02:00",
+          "hash": "sha256:fc4585785a4342377aa6dcd206dc3e13d35ec45faa15f4935fad1027d83c0be8"
+        },
+        {
+          "path": "C:/Users/elish/Elishevas original storage/Elisheva/Ai developer/second project/rag-md/kiro-steering/tech.md",
+          "last_modified": "2026-12-21T21:09:31+02:00",
+          "hash": "sha256:9335b82d790f3eb1ef56aed6eb235cbd755dc2d13b5f6e13e245d4b90a92eafe"
+        }
+      ]
+    },
+    {
+      "tool": "cursor",
+      "root_path": "cursor-rules",
+      "files": [
+        {
+          "path": "C:/Users/elish/Elishevas original storage/Elisheva/Ai developer/second project/rag-md/cursor-rules/coding-rules.mdc",
+          "last_modified": "2026-12-21T22:43:56+02:00",
+          "hash": "sha256:69bf2f4b06d4deb082bbc3058384053d25f2ae7c259a0fb1fa9e389ee2582173"
+        },
+        {
+          "path": "C:/Users/elish/Elishevas original storage/Elisheva/Ai developer/second project/rag-md/cursor-rules/decisions.mdc",
+          "last_modified": "2026-12-21T22:43:56+02:00",
+          "hash": "sha256:c57ed606086e6faeeabfb1692ac54fc1646d68e722bdef62d6813dd649969cfe"
+        },
+        {
+          "path": "C:/Users/elish/Elishevas original storage/Elisheva/Ai developer/second project/rag-md/cursor-rules/design.mdc",
+          "last_modified": "2026-12-21T22:43:56+02:00",
+          "hash": "sha256:d0673b106002ba6c25a0b9493b982039cb3f052f1e2fabf67834d102db04c92f"
+        },
+        {
+          "path": "C:/Users/elish/Elishevas original storage/Elisheva/Ai developer/second project/rag-md/cursor-rules/sensitive-parts.mdc",
+          "last_modified": "2026-12-21T22:43:56+02:00",
+          "hash": "sha256:bac0974c542edc930056f9497cd1c6f78c93b241ef46128b3399719fb28fc410"
+        }
+      ]
+    }
+  ],
+  "items": {
+    "decisions": [
+      {
+        "title": "AI Model Selection",
+        "summary": "The game uses AWS Bedrock models (Nova Pro, Claude Sonnet 3.7/4) for various AI-driven features.",
+        "tags": [
+          "ai",
+          "aws",
+          "bedrock"
+        ],
+        "severity": null,
+        "id": "decisions-001",
+        "source": {
+          "tool": "kiro",
+          "file": "C:/Users/elish/Elishevas original storage/Elisheva/Ai developer/second project/rag-md/kiro-steering/product.md",
+          "anchor": "## AI Integration",
+          "line_range": [
+            17,
+            21
+          ]
+        },
+        "observed_at": "2026-12-21T21:08:58+02:00"
+      },
+      {
+        "title": "Multiplayer Architecture",
+        "summary": "Real-time multiplayer is implemented using WebSocket-based client-server architecture.",
+        "tags": [
+          "multiplayer",
+          "websocket"
+        ],
+        "severity": null,
+        "id": "decisions-002",
+        "source": {
+          "tool": "kiro",
+          "file": "C:/Users/elish/Elishevas original storage/Elisheva/Ai developer/second project/rag-md/kiro-steering/product.md",
+          "anchor": "# Product Overview",
+          "line_range": [
+            8,
+            8
+          ]
+        },
+        "observed_at": "2026-12-21T21:08:58+02:00"
+      },
+      {
+        "title": "Frontend Systems Architecture",
+        "summary": "The client uses a system-based architecture where independent systems communicate via events.",
+        "tags": [
+          "architecture",
+          "frontend",
+          "systems"
+        ],
+        "severity": null,
+        "id": "decisions-003",
+        "source": {
+          "tool": "kiro",
+          "file": "C:/Users/elish/Elishevas original storage/Elisheva/Ai developer/second project/rag-md/kiro-steering/structure.md",
+          "anchor": "### Frontend Systems Architecture",
+          "line_range": [
+            40,
+            44
+          ]
+        },
+        "observed_at": "2026-12-21T21:09:20+02:00"
+      },
+      {
+        "title": "Message-Driven Communication",
+        "summary": "WebSocket messages follow consistent naming patterns (kebab-case), server handlers are organized by message type, and event-driven frontend updates maintain reactive state.",
+        "tags": [
+          "communication",
+          "websocket",
+          "event-driven"
+        ],
+        "severity": null,
+        "id": "decisions-004",
+        "source": {
+          "tool": "kiro",
+          "file": "C:/Users/elish/Elishevas original storage/Elisheva/Ai developer/second project/rag-md/kiro-steering/structure.md",
+          "anchor": "### Message-Driven Communication",
+          "line_range": [
+            47,
+            49
+          ]
+        },
+        "observed_at": "2026-12-21T21:09:20+02:00"
+      },
+      {
+        "title": "Infrastructure as Code",
+        "summary": "Each service has its own `iac/` directory containing CloudFormation YAML templates, deployment scripts, and environment-specific configurations.",
+        "tags": [
+          "infrastructure",
+          "deployment",
+          "iac"
+        ],
+        "severity": null,
+        "id": "decisions-005",
+        "source": {
+          "tool": "kiro",
+          "file": "C:/Users/elish/Elishevas original storage/Elisheva/Ai developer/second project/rag-md/kiro-steering/structure.md",
+          "anchor": "### Infrastructure as Code",
+          "line_range": [
+            52,
+            55
+          ]
+        },
+        "observed_at": "2026-12-21T21:09:20+02:00"
+      },
+      {
+        "title": "Testing Structure",
+        "summary": "Server tests are in `__tests__/` directories alongside source code, client tests use Vitest with Vue Test Utils, and test configuration is in respective package.json files.",
+        "tags": [
+          "testing",
+          "server",
+          "client"
+        ],
+        "severity": null,
+        "id": "decisions-006",
+        "source": {
+          "tool": "kiro",
+          "file": "C:/Users/elish/Elishevas original storage/Elisheva/Ai developer/second project/rag-md/kiro-steering/structure.md",
+          "anchor": "### Testing Structure",
+          "line_range": [
+            58,
+            60
+          ]
+        },
+        "observed_at": "2026-12-21T21:09:20+02:00"
+      },
+      {
+        "title": "Technology Stack Selection",
+        "summary": "Bun is chosen as the primary JavaScript runtime for both client and server development.",
+        "tags": [
+          "runtime",
+          "bun"
+        ],
+        "severity": null,
+        "id": "decisions-007",
+        "source": {
+          "tool": "kiro",
+          "file": "C:/Users/elish/Elishevas original storage/Elisheva/Ai developer/second project/rag-md/kiro-steering/tech.md",
+          "anchor": "## Runtime & Build System",
+          "line_range": [
+            4,
+            4
+          ]
+        },
+        "observed_at": "2026-12-21T21:09:31+02:00"
+      },
+      {
+        "title": "Containerization",
+        "summary": "Docker/Podman is used for containerized development environment with compose orchestration.",
+        "tags": [
+          "containerization",
+          "docker",
+          "podman"
+        ],
+        "severity": null,
+        "id": "decisions-008",
+        "source": {
+          "tool": "kiro",
+          "file": "C:/Users/elish/Elishevas original storage/Elisheva/Ai developer/second project/rag-md/kiro-steering/tech.md",
+          "anchor": "## Runtime & Build System",
+          "line_range": [
+            5,
+            5
+          ]
+        },
+        "observed_at": "2026-12-21T21:09:31+02:00"
+      },
+      {
+        "title": "Type Safety",
+        "summary": "TypeScript is used throughout the codebase for type safety.",
+        "tags": [
+          "typescript",
+          "type-safety"
+        ],
+        "severity": null,
+        "id": "decisions-009",
+        "source": {
+          "tool": "kiro",
+          "file": "C:/Users/elish/Elishevas original storage/Elisheva/Ai developer/second project/rag-md/kiro-steering/tech.md",
+          "anchor": "## Runtime & Build System",
+          "line_range": [
+            6,
+            6
+          ]
+        },
+        "observed_at": "2026-12-21T21:09:31+02:00"
+      },
+      {
+        "title": "Frontend Framework",
+        "summary": "Vue.js 3 is selected as the component-based UI framework using Composition API.",
+        "tags": [
+          "frontend",
+          "vue"
+        ],
+        "severity": null,
+        "id": "decisions-010",
+        "source": {
+          "tool": "kiro",
+          "file": "C:/Users/elish/Elishevas original storage/Elisheva/Ai developer/second project/rag-md/kiro-steering/tech.md",
+          "anchor": "## Frontend (Client)",
+          "line_range": [
+            9,
+            9
+          ]
+        },
+        "observed_at": "2026-12-21T21:09:31+02:00"
+      },
+      {
+        "title": "State Management",
+        "summary": "Pinia is used for state management of reactive game state.",
+        "tags": [
+          "state-management",
+          "pinia"
+        ],
+        "severity": null,
+        "id": "decisions-011",
+        "source": {
+          "tool": "kiro",
+          "file": "C:/Users/elish/Elishevas original storage/Elisheva/Ai developer/second project/rag-md/kiro-steering/tech.md",
+          "anchor": "## Frontend (Client)",
+          "line_range": [
+            10,
+            10
+          ]
+        },
+        "observed_at": "2026-12-21T21:09:31+02:00"
+      },
+      {
+        "title": "Build Tool",
+        "summary": "Vite is chosen as the build tool and development server.",
+        "tags": [
+          "build-tool",
+          "vite"
+        ],
+        "severity": null,
+        "id": "decisions-012",
+        "source": {
+          "tool": "kiro",
+          "file": "C:/Users/elish/Elishevas original storage/Elisheva/Ai developer/second project/rag-md/kiro-steering/tech.md",
+          "anchor": "## Frontend (Client)",
+          "line_range": [
+            11,
+            11
+          ]
+        },
+        "observed_at": "2026-12-21T21:09:31+02:00"
+      },
+      {
+        "title": "Backend Communication",
+        "summary": "Bun WebSocket Server is used for real-time bidirectional communication.",
+        "tags": [
+          "backend",
+          "websocket"
+        ],
+        "severity": null,
+        "id": "decisions-013",
+        "source": {
+          "tool": "kiro",
+          "file": "C:/Users/elish/Elishevas original storage/Elisheva/Ai developer/second project/rag-md/kiro-steering/tech.md",
+          "anchor": "## Backend (Server)",
+          "line_range": [
+            16,
+            16
+          ]
+        },
+        "observed_at": "2026-12-21T21:09:31+02:00"
+      },
+      {
+        "title": "AI Model Integration",
+        "summary": "Amazon Bedrock is used for AI model integration with specific models listed.",
+        "tags": [
+          "ai",
+          "aws",
+          "bedrock"
+        ],
+        "severity": null,
+        "id": "decisions-014",
+        "source": {
+          "tool": "kiro",
+          "file": "C:/Users/elish/Elishevas original storage/Elisheva/Ai developer/second project/rag-md/kiro-steering/tech.md",
+          "anchor": "## AWS Services",
+          "line_range": [
+            22,
+            22
+          ]
+        },
+        "observed_at": "2026-12-21T21:09:31+02:00"
+      },
+      {
+        "title": "Database Selection",
+        "summary": "DynamoDB is chosen for game state and inventory persistence.",
+        "tags": [
+          "database",
+          "dynamodb"
+        ],
+        "severity": null,
+        "id": "decisions-015",
+        "source": {
+          "tool": "kiro",
+          "file": "C:/Users/elish/Elishevas original storage/Elisheva/Ai developer/second project/rag-md/kiro-steering/tech.md",
+          "anchor": "## AWS Services",
+          "line_range": [
+            23,
+            23
+          ]
+        },
+        "observed_at": "2026-12-21T21:09:31+02:00"
+      },
+      {
+        "title": "Authentication",
+        "summary": "Amazon Cognito is used for user authentication and authorization.",
+        "tags": [
+          "auth",
+          "cognito"
+        ],
+        "severity": null,
+        "id": "decisions-016",
+        "source": {
+          "tool": "kiro",
+          "file": "C:/Users/elish/Elishevas original storage/Elisheva/Ai developer/second project/rag-md/kiro-steering/tech.md",
+          "anchor": "## AWS Services",
+          "line_range": [
+            24,
+            24
+          ]
+        },
+        "observed_at": "2026-12-21T21:09:31+02:00"
+      },
+      {
+        "title": "Libraries",
+        "summary": "Use React 19 with Create React App, Redux Toolkit, react-redux, and react-router-dom 7.",
+        "tags": [
+          "ui",
+          "state",
+          "navigation"
+        ],
+        "severity": null,
+        "id": "decisions-017",
+        "source": {
+          "tool": "cursor",
+          "file": "C:/Users/elish/Elishevas original storage/Elisheva/Ai developer/second project/rag-md/cursor-rules/decisions.mdc",
+          "anchor": "## Libraries",
+          "line_range": [
+            10,
+            13
+          ]
+        },
+        "observed_at": "2026-12-21T22:43:56+02:00"
+      },
+      {
+        "title": "Data Structure",
+        "summary": "No database or server; all data is initial state in Redux reducers with specific fields for recipes and users.",
+        "tags": [
+          "data",
+          "redux"
+        ],
+        "severity": null,
+        "id": "decisions-018",
+        "source": {
+          "tool": "cursor",
+          "file": "C:/Users/elish/Elishevas original storage/Elisheva/Ai developer/second project/rag-md/cursor-rules/decisions.mdc",
+          "anchor": "## Data",
+          "line_range": [
+            15,
+            18
+          ]
+        },
+        "observed_at": "2026-12-21T22:43:56+02:00"
+      },
+      {
+        "title": "Recipe Images",
+        "summary": "Recipe images are stored as files in the `public` directory.",
+        "tags": [
+          "ui",
+          "assets"
+        ],
+        "severity": null,
+        "id": "decisions-019",
+        "source": {
+          "tool": "cursor",
+          "file": "C:/Users/elish/Elishevas original storage/Elisheva/Ai developer/second project/rag-md/cursor-rules/decisions.mdc",
+          "anchor": "## Data",
+          "line_range": [
+            19,
+            19
+          ]
+        },
+        "observed_at": "2026-12-21T22:43:56+02:00"
+      },
+      {
+        "title": "Main Design Color",
+        "summary": "The main design color is lavender purple: `--lav-deep` #8f73d9. It is used for links, the site name and focused inputs.",
+        "tags": [
+          "ui",
+          "colors"
+        ],
+        "severity": null,
+        "id": "decisions-020",
+        "source": {
+          "tool": "cursor",
+          "file": "C:/Users/elish/Elishevas original storage/Elisheva/Ai developer/second project/rag-md/cursor-rules/design.mdc",
+          "anchor": "## Colors (defined in src/App.css)",
+          "line_range": [
+            10,
+            10
+          ]
+        },
+        "observed_at": "2026-12-21T22:43:56+02:00"
+      },
+      {
+        "title": "Secondary Colors",
+        "summary": "Secondary pastel colors: pink, peach, mint and sky blue.",
+        "tags": [
+          "ui",
+          "colors"
+        ],
+        "severity": null,
+        "id": "decisions-021",
+        "source": {
+          "tool": "cursor",
+          "file": "C:/Users/elish/Elishevas original storage/Elisheva/Ai developer/second project/rag-md/cursor-rules/design.mdc",
+          "anchor": "## Colors (defined in src/App.css)",
+          "line_range": [
+            11,
+            11
+          ]
+        },
+        "observed_at": "2026-12-21T22:43:56+02:00"
+      },
+      {
+        "title": "Text and Error Colors",
+        "summary": "Text color: `--ink` #3b3450. Delete and error color: `--danger` #f0708a.",
+        "tags": [
+          "ui",
+          "colors"
+        ],
+        "severity": null,
+        "id": "decisions-022",
+        "source": {
+          "tool": "cursor",
+          "file": "C:/Users/elish/Elishevas original storage/Elisheva/Ai developer/second project/rag-md/cursor-rules/design.mdc",
+          "anchor": "## Colors (defined in src/App.css)",
+          "line_range": [
+            12,
+            12
+          ]
+        },
+        "observed_at": "2026-12-21T22:43:56+02:00"
+      },
+      {
+        "title": "Page Background",
+        "summary": "The page background is a soft gradient with floating pastel blobs.",
+        "tags": [
+          "ui",
+          "layout"
+        ],
+        "severity": null,
+        "id": "decisions-023",
+        "source": {
+          "tool": "cursor",
+          "file": "C:/Users/elish/Elishevas original storage/Elisheva/Ai developer/second project/rag-md/cursor-rules/design.mdc",
+          "anchor": "## Colors (defined in src/App.css)",
+          "line_range": [
+            13,
+            13
+          ]
+        },
+        "observed_at": "2026-12-21T22:43:56+02:00"
+      },
+      {
+        "title": "Fonts",
+        "summary": "Headings use Fraunces, other text uses Nunito.",
+        "tags": [
+          "ui",
+          "fonts"
+        ],
+        "severity": null,
+        "id": "decisions-024",
+        "source": {
+          "tool": "cursor",
+          "file": "C:/Users/elish/Elishevas original storage/Elisheva/Ai developer/second project/rag-md/cursor-rules/design.mdc",
+          "anchor": "## Fonts and shapes",
+          "line_range": [
+            16,
+            16
+          ]
+        },
+        "observed_at": "2026-12-21T22:43:56+02:00"
+      },
+      {
+        "title": "Site Name",
+        "summary": "The site name shown in the navigation bar is 'Cozy Kitchen'.",
+        "tags": [
+          "ui",
+          "content"
+        ],
+        "severity": null,
+        "id": "decisions-025",
+        "source": {
+          "tool": "cursor",
+          "file": "C:/Users/elish/Elishevas original storage/Elisheva/Ai developer/second project/rag-md/cursor-rules/design.mdc",
+          "anchor": "## Fonts and shapes",
+          "line_range": [
+            18,
+            18
+          ]
+        },
+        "observed_at": "2026-12-21T22:43:56+02:00"
+      },
+      {
+        "title": "RTL Handling",
+        "summary": "No RTL rule was defined. `public/index.html` has `lang='en'` and no `dir` attribute.",
+        "tags": [
+          "rtl"
+        ],
+        "severity": null,
+        "id": "decisions-026",
+        "source": {
+          "tool": "cursor",
+          "file": "C:/Users/elish/Elishevas original storage/Elisheva/Ai developer/second project/rag-md/cursor-rules/design.mdc",
+          "anchor": "## RTL",
+          "line_range": [
+            27,
+            27
+          ]
+        },
+        "observed_at": "2026-12-21T22:43:56+02:00"
+      },
+      {
+        "title": "Translation Decision",
+        "summary": "No decision was made about translating the interface.",
+        "tags": [
+          "translation"
+        ],
+        "severity": null,
+        "id": "decisions-027",
+        "source": {
+          "tool": "cursor",
+          "file": "C:/Users/elish/Elishevas original storage/Elisheva/Ai developer/second project/rag-md/cursor-rules/design.mdc",
+          "anchor": "## Translation",
+          "line_range": [
+            31,
+            31
+          ]
+        },
+        "observed_at": "2026-12-21T22:43:56+02:00"
+      }
+    ],
+    "rules": [
+      {
+        "title": "File Naming Conventions",
+        "summary": "Use kebab-case for file names, component names, and message types; camelCase for JavaScript/TypeScript variables and functions; PascalCase for Vue components and TypeScript interfaces; and .ts/.js extensions with TypeScript preferred.",
+        "tags": [
+          "naming",
+          "conventions",
+          "file"
+        ],
+        "severity": null,
+        "id": "rules-001",
+        "source": {
+          "tool": "kiro",
+          "file": "C:/Users/elish/Elishevas original storage/Elisheva/Ai developer/second project/rag-md/kiro-steering/structure.md",
+          "anchor": "## File Naming Conventions",
+          "line_range": [
+            63,
+            66
+          ]
+        },
+        "observed_at": "2026-12-21T21:09:20+02:00"
+      },
+      {
+        "title": "Code Quality Tools",
+        "summary": "ESLint with Vue and TypeScript configurations, Prettier for code formatting, and strict TypeScript type checking are enforced.",
+        "tags": [
+          "code-quality",
+          "eslint",
+          "prettier",
+          "typescript"
+        ],
+        "severity": null,
+        "id": "rules-002",
+        "source": {
+          "tool": "kiro",
+          "file": "C:/Users/elish/Elishevas original storage/Elisheva/Ai developer/second project/rag-md/kiro-steering/tech.md",
+          "anchor": "## Code Quality",
+          "line_range": [
+            71,
+            74
+          ]
+        },
+        "observed_at": "2026-12-21T21:09:31+02:00"
+      },
+      {
+        "title": "Components",
+        "summary": "Components are function components in `src/components`, with named exports. Forms keep their temporary values in `useState`. Shared data is read with `useSelector` and changed with `useDispatch`.",
+        "tags": [
+          "components",
+          "state",
+          "redux"
+        ],
+        "severity": null,
+        "id": "rules-003",
+        "source": {
+          "tool": "cursor",
+          "file": "C:/Users/elish/Elishevas original storage/Elisheva/Ai developer/second project/rag-md/cursor-rules/coding-rules.mdc",
+          "anchor": "## Components",
+          "line_range": [
+            10,
+            12
+          ]
+        },
+        "observed_at": "2026-12-21T22:43:56+02:00"
+      },
+      {
+        "title": "State (Redux Toolkit)",
+        "summary": "`myrecipe` (recipeReducer): the recipe list `arr_recipe` and the unfinished recipe `draft`. `myuser` (userReducer): the user list `arr_user`, including favorites `fav_rec`. `myflag` (flagReducer): logged-in flag, user name, user code and manager flag.",
+        "tags": [
+          "state",
+          "redux",
+          "reducers"
+        ],
+        "severity": null,
+        "id": "rules-004",
+        "source": {
+          "tool": "cursor",
+          "file": "C:/Users/elish/Elishevas original storage/Elisheva/Ai developer/second project/rag-md/cursor-rules/coding-rules.mdc",
+          "anchor": "## State (Redux Toolkit, `src/reducers`)",
+          "line_range": [
+            15,
+            17
+          ]
+        },
+        "observed_at": "2026-12-21T22:43:56+02:00"
+      },
+      {
+        "title": "Routing",
+        "summary": "Routes: home, login, signin, addrecipe, addingredient, favorites, moreinfo. 'signin' is the registration page.",
+        "tags": [
+          "routing"
+        ],
+        "severity": null,
+        "id": "rules-005",
+        "source": {
+          "tool": "cursor",
+          "file": "C:/Users/elish/Elishevas original storage/Elisheva/Ai developer/second project/rag-md/cursor-rules/coding-rules.mdc",
+          "anchor": "## Routing (`src/components/router.jsx`)",
+          "line_range": [
+            20,
+            21
+          ]
+        },
+        "observed_at": "2026-12-21T22:43:56+02:00"
+      },
+      {
+        "title": "User Permissions",
+        "summary": "Only logged-in users can see 'Add Recipe', 'Favorites', and 'add to favorites'.",
+        "tags": [
+          "auth",
+          "ui"
+        ],
+        "severity": null,
+        "id": "rules-006",
+        "source": {
+          "tool": "cursor",
+          "file": "C:/Users/elish/Elishevas original storage/Elisheva/Ai developer/second project/rag-md/cursor-rules/decisions.mdc",
+          "anchor": "## Permissions",
+          "line_range": [
+            21,
+            21
+          ]
+        },
+        "observed_at": "2026-12-21T22:43:56+02:00"
+      },
+      {
+        "title": "Recipe Deletion",
+        "summary": "A recipe can be deleted by the user who created it or by a manager.",
+        "tags": [
+          "auth",
+          "data"
+        ],
+        "severity": null,
+        "id": "rules-007",
+        "source": {
+          "tool": "cursor",
+          "file": "C:/Users/elish/Elishevas original storage/Elisheva/Ai developer/second project/rag-md/cursor-rules/decisions.mdc",
+          "anchor": "## Permissions",
+          "line_range": [
+            22,
+            22
+          ]
+        },
+        "observed_at": "2026-12-21T22:43:56+02:00"
+      },
+      {
+        "title": "CSS Class Definitions",
+        "summary": "App.css defines `.form-card` for forms, `.cards` for recipe cards and `.details` for the details page.",
+        "tags": [
+          "ui",
+          "css"
+        ],
+        "severity": null,
+        "id": "rules-008",
+        "source": {
+          "tool": "cursor",
+          "file": "C:/Users/elish/Elishevas original storage/Elisheva/Ai developer/second project/rag-md/cursor-rules/design.mdc",
+          "anchor": "## Layout",
+          "line_range": [
+            21,
+            21
+          ]
+        },
+        "observed_at": "2026-12-21T22:43:56+02:00"
+      },
+      {
+        "title": "Delete Button Class",
+        "summary": "The `.danger` class is used on the delete button.",
+        "tags": [
+          "ui",
+          "css"
+        ],
+        "severity": null,
+        "id": "rules-009",
+        "source": {
+          "tool": "cursor",
+          "file": "C:/Users/elish/Elishevas original storage/Elisheva/Ai developer/second project/rag-md/cursor-rules/design.mdc",
+          "anchor": "## Layout",
+          "line_range": [
+            23,
+            23
+          ]
+        },
+        "observed_at": "2026-12-21T22:43:56+02:00"
+      },
+      {
+        "title": "Responsive Design",
+        "summary": "Small screens are handled up to 600px width. Reduced motion is respected.",
+        "tags": [
+          "ui",
+          "responsive"
+        ],
+        "severity": null,
+        "id": "rules-010",
+        "source": {
+          "tool": "cursor",
+          "file": "C:/Users/elish/Elishevas original storage/Elisheva/Ai developer/second project/rag-md/cursor-rules/design.mdc",
+          "anchor": "## Layout",
+          "line_range": [
+            24,
+            24
+          ]
+        },
+        "observed_at": "2026-12-21T22:43:56+02:00"
+      },
+      {
+        "title": "Practice Rules",
+        "summary": "Practice rules file, written by Claude from the code (commit ec18d63), not generated by Cursor.",
+        "tags": [
+          "rules",
+          "documentation"
+        ],
+        "severity": null,
+        "id": "rules-011",
+        "source": {
+          "tool": "cursor",
+          "file": "C:/Users/elish/Elishevas original storage/Elisheva/Ai developer/second project/rag-md/cursor-rules/sensitive-parts.mdc",
+          "anchor": "# Sensitive parts and limitations",
+          "line_range": [
+            7,
+            7
+          ]
+        },
+        "observed_at": "2026-12-21T22:43:56+02:00"
+      }
+    ],
+    "warnings": [
+      {
+        "title": "Unused CSS Classes",
+        "summary": "Known gap: the components do not use the `.form-card`, `.cards`, and `.details` class names yet, so those styles are not applied.",
+        "tags": [
+          "ui",
+          "css"
+        ],
+        "severity": "medium",
+        "id": "warnings-001",
+        "source": {
+          "tool": "cursor",
+          "file": "C:/Users/elish/Elishevas original storage/Elisheva/Ai developer/second project/rag-md/cursor-rules/design.mdc",
+          "anchor": "## Layout",
+          "line_range": [
+            22,
+            22
+          ]
+        },
+        "observed_at": "2026-12-21T22:43:56+02:00"
+      },
+      {
+        "title": "Sensitive Components",
+        "summary": "`login.jsx`, `signin.jsx` and `userReducer.jsx` check users in the browser only. Passwords are stored as plain text in Redux state.",
+        "tags": [
+          "security",
+          "auth"
+        ],
+        "severity": "high",
+        "id": "warnings-002",
+        "source": {
+          "tool": "cursor",
+          "file": "C:/Users/elish/Elishevas original storage/Elisheva/Ai developer/second project/rag-md/cursor-rules/sensitive-parts.mdc",
+          "anchor": "## Most sensitive: login and registration",
+          "line_range": [
+            10,
+            11
+          ]
+        },
+        "observed_at": "2026-12-21T22:43:56+02:00"
+      }
+    ],
+    "changes": []
+  }
+}
